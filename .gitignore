@@ -1,0 +1,21 @@
+# Local configuration with secrets (copy db.properties.example to db.properties)
+src/main/resources/db.properties
+
+# Build output
+target/
+bin/
+build/
+src/build/
+*.class
+*.war
+
+# Local tools and IDE files
+.tools/
+.settings/
+.classpath
+.project
+.vscode/
+.idea/
+
+# Generated reports
+src/main/webapp/reports/
